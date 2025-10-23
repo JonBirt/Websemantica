@@ -1,0 +1,327 @@
+
+head{ 
+     display: flex;              /* Coloca los hijos (nav y section) en fila */
+    align-items: center;        /* Centra verticalmente */
+    justify-content: center;    /* Centra horizontalmente */
+    gap: 2rem;                  /* Espacio entre nav y section */
+    padding: 2rem;
+}
+/* Clases de utilidad */
+.negrita{
+    font-weight: bold;
+}
+.info{
+    font-size: 10px;
+    text-align: left;
+    background-color: #f0f8ff;
+}
+.clear{
+    clear: both;
+}
+
+/* Cabecera de todas las páginas */
+header {
+    background-image: url('/img/header.webp');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 20px;
+    height: 220px;
+    margin: 0 auto;
+    width: 100%;
+    position: sticky;
+    z-index: 10;
+    top: 0;
+    font-family: 'Arial', sans-serif;
+}
+header img { /*Logo de la cabecera*/
+    font-weight: 50px;
+    text-align: center;
+    padding: 10px;
+    width: 80px;
+    height: 80px;
+    align-items: center;
+}
+header h1{ /*Título de la cabecera*/
+    font-size: 60px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: bold 'Arial', sans-serif;
+    color: rgb(240, 7, 7);   
+}
+header ul{ /*Menu de navegación*/
+    list-style: none;
+    padding: 0;
+    margin: 0.5rem 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 5rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    font-size: 25px;
+    color: aqua;
+}
+header ul li{
+    color: yellow;
+    padding: 10px;
+}
+.video{ /*Estilo del video en la página principal*/
+    width: 300px;
+    height: 200px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+/*Estilo para sección de los países*/
+
+.seccion-paises{
+    width: 100%;
+    height: 800px;
+    background-color: #f0f8ff;
+    display: flex;
+}
+.nav-paises{
+    
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 3rem;
+    border: solid 5px #000;
+    flex-basis: 50%;
+    text-align: left;
+    align-items: right;
+}
+.aside-paises{
+    
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 3rem;
+    border: solid 5px #000;
+    flex-basis: 50%;
+    text-align: left;
+    align-items: right;
+}
+.fondo-paises{ /*Fondo de la sección de países*/
+    background-image: url(/img/Fondo.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+}
+ /*Estilo para sección de las experiencias*/
+
+
+.aside-experiencia{
+    
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 3rem;
+    border: solid 7px #000;
+    flex-basis: 50%;
+    text-align: center;
+    align-items: right;
+}
+.experiencia-h2{ /*Título de la sección de experiencias*/
+    
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: rgb(2, 10, 4);   
+    font-size: 40px;
+}
+.experiencia-h3{ /*Subtítulo de la sección de experiencias*/
+    
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: rgb(2, 10, 4);   
+    font-size: 30px;
+}
+.fondo-experiencia{ /*Fondo de la sección de experiencias*/
+    background-image: url(/img/fondo\ experiencia.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    padding: 50px;
+}
+
+    /*Estilo para sección de las noticias*/
+
+.nav-noticias{
+    
+    width: 75%;
+    list-style: none;
+    padding: 0;
+    margin: 0.5rem 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    font-size: 15px;
+    border: solid 5px #080808;
+    flex-basis: 75%;
+}
+.seccion-noticias{
+    width: 100%;
+    height: 1100px;
+    display: flex;
+}
+.aside-noticias{
+    width: 25%;
+    background-color: #daecfc;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 3rem;
+    border: solid 5px #050a02;
+    flex-basis: 25%;
+    text-align: center;
+    align-items: right;
+}
+.aside-noticias2{
+    margin: 20px;
+    padding: 40px;
+    font-size: 20px;
+    border: solid 2px #23ec11;
+    gap: 3rem;
+}
+.fondo-noticias{ /*Fondo de la sección de noticias*/
+    background-image: url(/img/Fondo\ noticias.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+}
+
+/* Más componentes generales */
+
+.titulo-h2{
+    background-color: #461ac0;
+    border: solid 2px #080808;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: rgb(17, 3, 3);   
+    font-size: 50px;
+}
+.flex-column {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+.inicio-aside{
+    line-height: 40px;
+    font-size: auto;
+    float: right;
+    background-color: rgb(194, 11, 185);
+    height: 30%;
+}
+.principal {
+    display: inline-block;
+    align-items: center;
+    gap: 2rem;
+    padding: 3rem 2rem;
+}
+.flex{
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+.block{
+    display: block;
+    text-align: center;
+}
+.inline{
+    display: inline;
+    text-align: center;
+}
+.flag{
+    margin: 20px;
+    text-align: center;
+}
+
+.fondo-contacto{
+    background-image: url(/img/fondocontacto.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+}
+
+/*Imagen*/
+
+section img{ /*Estilo de las imágenes en las secciones*/
+    width: 100px;
+    height: auto;
+    border-radius: 10px;
+    align-items: left;
+    display: flex;
+}
+aside img{ /*Estilo de las imágenes en los aside*/
+    background-color: #f0f8ff;
+    width: 100px;
+    align-items: right;
+    display: flex;
+}
+
+/*Artículos y textos*/
+
+article h3{
+    background-color: #f0f8ff;
+    font-family: 'Arial', sans-serif;
+    color: rgb(17, 3, 3);   
+    font-size: 25px;
+    border: solid 2px #080808;
+
+}
+aside p{
+    text-align: justify;
+    font-family: 'Arial', sans-serif; 
+    font-size: 20px;  
+    color: rgb(10, 9, 9);      
+}
+
+/* Estilo para el main*/
+
+main{
+    background-color: #4c369ebb;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: rgb(151, 11, 11);
+    display: flex;
+    font-size: 15px;
+    line-height: 1.8;  
+}
+main img{
+    width: auto;
+    height: 200px;
+    border-radius: 15px;
+    display: inline;
+}
+main h5{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(128, 233, 9);
+}
+main p{
+    text-align: justify;
+    font-family: 'Arial', sans-serif;   
+    color: rgb(10, 9, 9);
+}
+.enlaces{
+    border: solid 2px #080808;
+}
+
+/* Estilo para el footer*/
+
+footer{ 
+    background-color: #012e3f;
+    text-align: center;
+    padding: 10px;
+    font-family: 'Arial', sans-serif;
+    color: rgb(245, 6, 6);
+}
